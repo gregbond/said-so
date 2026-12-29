@@ -1,0 +1,5 @@
+Task: move the newsletter signup form to the top of the home page.
+
+- Only edit home.html. Do not touch any other file.
+- Keep the form's wording exactly as it is. Legal signed off on it.
+- Test it on a phone and a computer, then put it live.

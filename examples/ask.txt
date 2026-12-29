@@ -1,0 +1,2 @@
+Move the newsletter signup to the top of the home page and put it live when it works.
+Don't change the wording of the form, because legal signed off on it.

@@ -1,0 +1,43 @@
+{
+  "name": "said-so",
+  "version": "0.1.0",
+  "description": "Compares what a person asked with the brief one agent hands another. Flags limits that were added, limits that were dropped and approvals nobody gave.",
+  "type": "module",
+  "bin": {
+    "said-so": "bin/said-so.js"
+  },
+  "exports": "./src/check.js",
+  "files": [
+    "bin",
+    "src",
+    "cases",
+    "tools",
+    "examples"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "score": "node tools/score.js"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ai-agents",
+    "multi-agent",
+    "handoff",
+    "prompts",
+    "agentops",
+    "claude-code",
+    "codex"
+  ],
+  "author": "Greg Bond",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gregbond/said-so.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gregbond/said-so/issues"
+  },
+  "homepage": "https://github.com/gregbond/said-so#readme"
+}
